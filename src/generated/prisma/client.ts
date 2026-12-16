@@ -46,3 +46,8 @@ export { Prisma }
  * 
  */
 export type Visitor = Prisma.VisitorModel
+/**
+ * Model AnalyticsEvent
+ * 
+ */
+export type AnalyticsEvent = Prisma.AnalyticsEventModel

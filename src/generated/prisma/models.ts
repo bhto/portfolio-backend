@@ -9,4 +9,5 @@
  * 🟢 You can import this file directly.
  */
 export type * from './models/Visitor.js'
+export type * from './models/AnalyticsEvent.js'
 export type * from './commonInputTypes.js'

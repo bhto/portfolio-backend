@@ -22,3 +22,8 @@ export * from './enums.js';
  * 
  */
 export type Visitor = Prisma.VisitorModel
+/**
+ * Model AnalyticsEvent
+ * 
+ */
+export type AnalyticsEvent = Prisma.AnalyticsEventModel
