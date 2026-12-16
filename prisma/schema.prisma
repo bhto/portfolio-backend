@@ -19,3 +19,29 @@ model Visitor {
     device         String?
     createdAt      DateTime @default(now())
 }
+
+model AnalyticsEvent {
+    id             String   @id @default(cuid())
+    name           String
+    source         String?
+    referrer       String?
+    landingPage    String?
+    utmSource      String?
+    utmMedium      String?
+    utmCampaign    String?
+    utmContent     String?
+    utmTerm        String?
+    target         String?
+    reason         String?
+    country        String?
+    city           String?
+    browser        String?
+    browserVersion String?
+    os             String?
+    osVersion      String?
+    device         String?
+    createdAt      DateTime @default(now())
+
+    @@index([name, createdAt])
+    @@index([createdAt])
+}
